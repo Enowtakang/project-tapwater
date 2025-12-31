@@ -1,0 +1,6 @@
+path: C:\Users\HP\PycharmProjects\cv-uqtr-2026\data2
+train: images\train
+val: images\val
+
+nc: 1
+names: ["fish"]
